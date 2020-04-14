@@ -24,7 +24,7 @@ After running your query, the above salary table should have the following rows:
 update salary set sex = char(ascii('f') ^ ascii('m') ^ ascii(sex))
 ```
 
-## Problem 2
+### Problem 2
 
 There is a table courses with columns: student and class
 
@@ -62,7 +62,7 @@ Should output:
 select class from courses group by class having count(distinct student) >= 5
 ```
 
-### Problem:
+### Problem 3:
 
 X city opened a new cinema, many people would like to go to this cinema. The cinema also gives out a poster indicating the movies’ ratings and descriptions.
 
