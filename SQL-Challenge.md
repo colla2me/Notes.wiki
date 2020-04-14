@@ -31,7 +31,7 @@ There is a table courses with columns: student and class
 Please list out all classes which have more than or equal to 5 students.
 
 For example, the table:
-
+```
 +---------+------------+
 | student | class      |
 +---------+------------+
@@ -45,14 +45,16 @@ For example, the table:
 | H       | Math       |
 | I       | Math       |
 +---------+------------+
+```
 
 Should output:
-
+```
 +---------+
 | class   |
 +---------+
 | Math    |
 +---------+
+```
 
 > Note: The students should not be counted duplicate in each course.
 
@@ -69,7 +71,7 @@ X city opened a new cinema, many people would like to go to this cinema. The cin
 Please write a SQL query to output movies with an odd numbered ID and a description that is not ‘boring’. Order the result by rating.
 
 For example, table cinema:
-
+```
 +---------+-----------+--------------+-----------+
 |   id    | movie     |  description |  rating   |
 +---------+-----------+--------------+-----------+
@@ -79,16 +81,16 @@ For example, table cinema:
 |   4     | Ice song  |   Fantacy    |   8.6     |
 |   5     | House card|   Interesting|   9.1     |
 +---------+-----------+--------------+-----------+
-
+```
 For the example above, the output should be:
-
+```
 +---------+-----------+--------------+-----------+
 |   id    | movie     |  description |  rating   |
 +---------+-----------+--------------+-----------+
 |   5     | House card|   Interesting|   9.1     |
 |   1     | War       |   great 3D   |   8.9     |
 +---------+-----------+--------------+-----------+
-
+```
 ### Solution:
 
 ```SQL
